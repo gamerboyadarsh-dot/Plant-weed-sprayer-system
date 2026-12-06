@@ -27,7 +27,7 @@ This project develops an explainable, lightweight **dual-cue computer vision pip
 4. Achieves **43.4% to 78.4% chemical volume reduction** while completely sparing non-target cash crops.
 
 ---
-
+THE DEPLOYED LINK :-"https://plant-weed-sprayer-system.onrender.com"
 ## 2. System Architecture
 
 The project is structured as a full-stack, cloud-deployable platform:
